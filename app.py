@@ -4,7 +4,7 @@ from openai import OpenAI
 # 🔑 OpenRouter / OpenAI setup
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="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",
+    api_key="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",
 )
 
 st.title("TalentScout Hiring Assistant 🤖")
